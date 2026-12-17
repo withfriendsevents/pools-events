@@ -1,0 +1,10 @@
+{
+  "name": "pools-events",
+  "version": "1.0.0",
+  "description": "Find public events by city, date or organizer. Check the local start time, venue and cancellation status, then open the listing on Pools.",
+  "mcpServers": {
+    "pools": {
+      "httpUrl": "https://pools.events/mcp/public/"
+    }
+  }
+}
